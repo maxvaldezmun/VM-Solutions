@@ -3,7 +3,7 @@
 Sitio web oficial de **VM Solutions**, desarrollado con enfoque en rendimiento, diseño responsivo y una experiencia de usuario clara y moderna.
 
 ## Demo en vivo
-- **Sitio web:** [vm-solutions.pages.dev](https://vm-solutions.pages.dev) *(actualiza con tu dominio final)*
+- **Sitio web:** [vm-solutions.pages.dev](https://vm-solutions.pages.dev)
 
 ## Tecnologías utilizadas
 - **Frontend:** HTML5, CSS3, JavaScript
