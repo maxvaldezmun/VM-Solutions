@@ -1,0 +1,16 @@
+# Cloudflare Pages Configuration — VM Solutions
+# NEVER store secrets here. Provision them with:
+#   wrangler pages secret put SUPABASE_URL
+#   wrangler pages secret put SUPABASE_SERVICE_ROLE_KEY
+#   wrangler pages secret put TURNSTILE_SECRET_KEY
+#   wrangler pages secret put ALLOWED_ORIGIN
+
+name = "vm-solutions"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "."
+upload_source_maps = false
+
+# Optional: Bind a KV namespace for globally consistent rate limiting across edge PoPs.
+# [[kv_namespaces]]
+# binding = "RATE_LIMIT_KV"
+# id = "<your-kv-namespace-id>"
